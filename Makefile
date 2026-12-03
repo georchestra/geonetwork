@@ -1,6 +1,6 @@
 BTAG=4.4.x-SNAPSHOT
 
-deb:
+deb: war
 	mvn package deb:package -pl web -PdebianPackage,datahub-integration -DskipTests ${DEPLOY_OPTS}
 
 docker-build: war
