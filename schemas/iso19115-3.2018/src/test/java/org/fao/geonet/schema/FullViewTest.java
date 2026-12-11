@@ -78,7 +78,6 @@ public class FullViewTest {
 
 
     @Test
-    @Ignore("This test cannot handle geOrchestra header imported with base-variables.xsl")
     public void fullViewMultilingual() throws Exception {
         Path xslFile = getResourceInsideSchema("formatter/xsl-view/view.xsl");
         Path xmlFile = getResource("UpperRhineCastles-ISO19115-3-full-view-form.xml");
@@ -92,7 +91,6 @@ public class FullViewTest {
     }
 
     @Test
-    @Ignore("This test cannot handle geOrchestra header imported with base-variables.xsl")
     public void fullViewTwoLineagesAndConstraints() throws Exception {
         Path xslFile = getResourceInsideSchema("formatter/xsl-view/view.xsl");
         Element form = Xml.loadFile(getResource("UpperRhineCastles-ISO19115-3-full-view-form.xml"));

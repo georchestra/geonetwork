@@ -70,7 +70,6 @@ public class BuildEditorFormTest {
 	}
 
 	@Test
-    @Ignore("This test cannot handle geOrchestra header imported with base-variables.xsl")
 	public void rawUpperRhineCastlesEdit() throws Exception {
 		Path xslFile = getResource("gn-site/xslt/ui-metadata/edit/edit.xsl");
 		Path xmlFile = getResource("raw-UpperRhineCastles-inflated-for-edition.xml");

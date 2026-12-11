@@ -214,4 +214,34 @@ public class XslUtil {
     public static String html2text(String html, boolean substituteHtmlToTextLayoutElement) {
         return html;
     }
+
+    // geOrchestra header functions used by xslt/common/base-variables.xsl,
+    // returning the defaults of core's XslUtil.
+    public static String getGeorchestraHeaderUrl() {
+        return "/header/";
+    }
+
+    public static String getGeorchestraHeaderHeight() {
+        return "80";
+    }
+
+    public static String getGeorchestraUseLegacyHeader() {
+        return "false";
+    }
+
+    public static String getGeorchestraHeaderScript() {
+        return "https://cdn.jsdelivr.net/gh/georchestra/header@dist/header.js";
+    }
+
+    public static String getGeorchestraHeaderLogo() {
+        return "https://www.georchestra.org/public/georchestra-logo.svg";
+    }
+
+    public static String getGeorchestraHeaderStylesheet() {
+        return "";
+    }
+
+    public static String getGeorchestraHeaderConfigFile() {
+        return "";
+    }
 }
