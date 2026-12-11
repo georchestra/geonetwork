@@ -965,7 +965,7 @@
               sections: [
                 {
                   filter:
-                    "protocol:OGC:WMS|OGC:WMTS|ESRI:.*|atom.*|REST|OGC API Maps|OGC API Records",
+                    "protocol:OGC:WMS|OGC:WMTS|OGC:COG|OGC:3DTILES|ESRI:.*|atom.*|REST|OGC API Maps|OGC API Records",
                   title: "API"
                 },
                 {
